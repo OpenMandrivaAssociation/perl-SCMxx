@@ -1,6 +1,6 @@
 %define module 	SCMxx
 %define version 0.4.1
-%define release 8
+%define release 9
 
 Summary:	Perl module to access siemens cell phonebooks
 Name: 		perl-%{module}
